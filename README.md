@@ -17,6 +17,8 @@ No API key or server is required. The first photo OCR use downloads the OCR engi
 
 GitHub Pages deploys the static site automatically when changes are pushed to `main`. Enable Pages in the repository settings with **GitHub Actions** as the build and deployment source.
 
+Website: <https://harshild-8545.github.io/braintumerdetector/>
+
 ## Checks
 
 ```sh

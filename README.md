@@ -17,8 +17,6 @@ The AI request runs on the server through `@lovable.dev/ai-gateway`; the key mus
 
 The current model is `openai/gpt-5.4-mini` to keep analysis costs lower. Gateway access and credits depend on the configured Lovable account.
 
-Website: <https://harshild-8545.github.io/braintumerdetector/>
-
 ## Checks
 
 ```sh

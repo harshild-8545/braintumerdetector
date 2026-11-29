@@ -1,21 +1,21 @@
-# Brain Report Insight
+# Brain Report Explainer
 
-A college project that lets users upload a brain MRI/CT image or an image of a brain report and receive an AI-generated, educational summary. It is not a medical diagnostic tool.
+A no-account, static educational website for highlighting common terms in written brain imaging reports. It can extract text from a photo in the browser, then show a short glossary and the surrounding report wording.
 
-## Development
+**This is not an AI diagnostic tool.** It does not determine whether a tumor is present and cannot interpret MRI/CT image pixels. It only finds terms in report text and gives general definitions. A qualified clinician should interpret the complete report.
 
-Requires Node.js and npm.
+## Run locally
 
 ```sh
 npm install
-cp .env.example .env
-# Set LOVABLE_API_KEY in .env to a valid server-side Lovable AI Gateway key.
 npm run dev
 ```
 
-The AI request runs on the server through `@lovable.dev/ai-gateway`; the key must never be added to client code or committed. For deployments, configure `LOVABLE_API_KEY` as a secret in the hosting provider's server/runtime environment. Adding the project to GitHub does not provide an AI key or deploy the app.
+No API key or server is required. The first photo OCR use downloads the OCR engine and English language data from public CDNs. The photo itself is processed locally in your browser.
 
-The current model is `openai/gpt-5.4-mini` to keep analysis costs lower. Gateway access and credits depend on the configured Lovable account.
+## Deploy
+
+GitHub Pages deploys the static site automatically when changes are pushed to `main`. Enable Pages in the repository settings with **GitHub Actions** as the build and deployment source.
 
 ## Checks
 
@@ -23,5 +23,3 @@ The current model is `openai/gpt-5.4-mini` to keep analysis costs lower. Gateway
 npm test
 npm run build
 ```
-
-AI-generated summaries can be incorrect and must not be used to make healthcare decisions. Consult a qualified medical professional for interpretation of scans or reports.
